@@ -1,0 +1,8 @@
+{
+    "display_name": "Buzz on Reply",
+    "version": "1.0.0",
+    "description": "Vibrates your phone when the AI finishes generating a response.",
+    "author": "you",
+    "js": "index.js",
+    "requires": []
+}
